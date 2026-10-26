@@ -1,3 +1,4 @@
 更新一下
-通过网盘分享的文件：DA-Haze.zip
-链接: https://pan.baidu.com/s/1vdCYOJgXrFNI1xEFhu2neg 提取码: 1234
+我用夸克网盘分享了「DA-Haze.zip」，点击链接即可保存。打开「夸克APP」，无需下载在线播放视频，畅享原画5倍速，支持电视投屏。
+链接：https://pan.quark.cn/s/d098751b81be
+提取码：2xui
